@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <mg.arovyuniversitymahatoky.applicationpaint
+        android:id="@+id/drawingView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="#FFFFFF"
+        tools:ignore="MissingClass" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#F5F5F5"
+        android:padding="8dp"
+        android:elevation="4dp">
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scrollbars="none">
+            <LinearLayout
+                android:id="@+id/colorPalette"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"/>
+        </HorizontalScrollView>
+
+        <SeekBar
+            android:id="@+id/seekBrushSize"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:max="100"
+            android:progress="10"
+            android:layout_marginBottom="4dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button android:id="@+id/btnBrush"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Dessin"
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnEraser"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Gomme"
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnUndo"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Undo"
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnRedo"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Redo"
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnClear"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Effacer"
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnSave"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Sauv."
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnLine"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Line"
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnCircle"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Circle"
+                style="?attr/borderlessButtonStyle"/>
+            <Button android:id="@+id/btnRect"
+                android:layout_width="0dp" android:layout_height="40dp"
+                android:layout_weight="1" android:text="Rect"
+                style="?attr/borderlessButtonStyle"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>
